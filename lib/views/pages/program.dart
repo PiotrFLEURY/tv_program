@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:tv_program/models/program.dart';
 import 'package:tv_program/views/widgets/safe_image.dart';
 

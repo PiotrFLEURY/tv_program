@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class TvProgTheme {
   static const Color backgroundColor = Color(0xFF204143);

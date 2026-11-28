@@ -47,13 +47,13 @@ abstract class _$SelectedProgram extends $Notifier<SelectedProgramEnum> {
   SelectedProgramEnum build();
   @$mustCallSuper
   @override
-  void runBuild() {
+  WhenComplete runBuild() {
     final ref = this.ref as $Ref<SelectedProgramEnum, SelectedProgramEnum>;
     final element = ref.element as $ClassProviderElement<
         AnyNotifier<SelectedProgramEnum, SelectedProgramEnum>,
         SelectedProgramEnum,
         Object?,
         Object?>;
-    element.handleCreate(ref, build);
+    return element.handleCreate(ref, build);
   }
 }

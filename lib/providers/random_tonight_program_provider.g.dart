@@ -40,13 +40,13 @@ abstract class _$RandomTonightProgram extends $AsyncNotifier<Program?> {
   FutureOr<Program?> build();
   @$mustCallSuper
   @override
-  void runBuild() {
+  WhenComplete runBuild() {
     final ref = this.ref as $Ref<AsyncValue<Program?>, Program?>;
     final element = ref.element as $ClassProviderElement<
         AnyNotifier<AsyncValue<Program?>, Program?>,
         AsyncValue<Program?>,
         Object?,
         Object?>;
-    element.handleCreate(ref, build);
+    return element.handleCreate(ref, build);
   }
 }
