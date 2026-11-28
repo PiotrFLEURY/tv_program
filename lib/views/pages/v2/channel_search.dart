@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:tv_program/providers/filtered_channels_provider.dart';
 import 'package:tv_program/views/colors.dart';
@@ -62,7 +62,12 @@ class ChannelSearch extends ConsumerWidget {
             loading: () => SizedBox(),
           ),
           Padding(
-            padding: const EdgeInsets.all(16.0),
+            padding: const EdgeInsets.only(
+              left: 16.0,
+              top: 16.0,
+              right: 16.0,
+              bottom: 64.0,
+            ),
             child: TvProgSearchBar(hint: 'Trouver une chaîne'),
           ),
         ],
